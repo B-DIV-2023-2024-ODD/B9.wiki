@@ -1,0 +1,1 @@
+## Assigning the weight to the objects
