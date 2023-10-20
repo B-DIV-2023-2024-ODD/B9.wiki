@@ -42,9 +42,9 @@
 |14.|Low Maintenance|9|++|++|+|
 |15.|User Profiles|7|-|++|+|
 |16.|Ease To Use|9|+|+|++|
-|17.|Use Of Standards|7|+|+|--|
+|17.|Use Of Standards|7|++|+|--|
 |18.|Visual Appleal|8|++|--|++|
 |19.|Cost|8|-|-|++|
-||Score(+)||26|23|22|
+||Score(+)||27|23|22|
 ||Score(-)||5|7|7|
-||Total||31|30|29|
+||Total||32|30|29|
