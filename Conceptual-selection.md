@@ -48,3 +48,6 @@
 ||Score(+)||27|23|22|
 ||Score(-)||5|7|7|
 ||Total||22|16|15|
+
+## Task 3:Justification for the score given;
+![Screenshot 2023-10-26 130358](https://github.com/B-DIV-2023-2024-ODD/B9/assets/145695025/5a1eedea-2fda-48e0-bb6e-3a09b25a67bb)
