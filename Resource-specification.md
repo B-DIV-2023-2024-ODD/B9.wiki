@@ -1,0 +1,32 @@
+## Given
+. Diameter of the hole = 5mm
+
+. Radius of the hole = 2.5mm
+
+. density of the acrylic sheet = 1.15gcm^-3
+
+. density of the foam sheet = 0.015gcm^-3
+
+. Mass of the dc motor = 170gm 
+
+. density of the plywood = 0.4gcm^-3  
+       
+. Length of the acrylic sheet = 457.2mm
+
+. Breadth of the acrylic sheet = 304.8mm
+
+. thickness of the acrylic sheet = 4mm
+
+. Thickness of the window 10mm
+
+. length of the window = 457.2mm
+
+. Breadth if the window = 304.8mm
+
+. Speed of the DC motor = 60rpm
+
+. Length pf the foam sheet = 318.4mm
+
+. Breadth of the foam sheet = 318.4mm
+
+. Thickness of the foam sheet = 5mm
