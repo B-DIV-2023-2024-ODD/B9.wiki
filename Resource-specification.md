@@ -55,3 +55,18 @@ m=1.15 * 675
 
 m=776g
 
+## Calculation of foam sheet
+V=l*B*H
+
+V=31.8*20*0.5
+
+V=318cm^3
+
+Mass
+
+m=Density * Volume
+
+m=0.015 * 318cm^3
+
+m=4.77kg
+
