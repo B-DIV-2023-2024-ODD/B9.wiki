@@ -33,11 +33,11 @@
 
 ## Calculation of acrylic sheet
 
-l=45
+l=45cm
 
-w=30
+w=30cm
 
-h=0.5
+h=0.5cm
 
 Volume
 
@@ -53,7 +53,31 @@ m=Density*volume
 
 m=1.15 * 675
 
-m=776g
+m=0.7g
+
+## Calculation of acrylic sheet
+
+l=45cm
+
+w=30cm
+
+h=10cm
+
+Volume
+
+v=l * w * h
+
+v=45 * 30 * 10
+
+v=13500cm^3
+
+Mass
+
+m=Density*volume
+
+m=0.4*13500 
+
+m=5400g
 
 ## Calculation of foam sheet
 V=l*B*H
@@ -68,5 +92,22 @@ m=Density * Volume
 
 m=0.015 * 318cm^3
 
-m=4.77kg
+m=4.77g
+
+## Total mass
+TM=mass of acrylic sheet + mass of foam sheet + mass of the plywood + one DC motor
+TM=0.7+4.77+5400+170
+TM=5575g
+TM=5kg
+  
+## Force Calculation
+F=μk*m*g
+F=0.2*5*9.8
+F=9.8kgms⁻¹
+
+Torque
+T=F*r
+ =9.8*2.5
+T=24.5Nm
+
 
