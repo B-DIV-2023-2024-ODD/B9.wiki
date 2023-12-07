@@ -31,3 +31,27 @@
 
 . Thickness of the foam sheet = 5mm
 
+## Calculation of acrylic sheet
+
+l=45
+
+w=30
+
+h=0.5
+
+Volume
+
+v=l * w * h
+
+v=45 * 30 * 0.5
+
+v=675cm^3
+
+Mass
+
+m=Density*volume
+
+m=1.15 * 675
+
+m=776g
+
