@@ -80,7 +80,7 @@ m=0.4*2700
 m=1080g
 
 ## Calculation of foam sheet
-V=l*b*h
+V=l * b * h
 
 V=31*20*0.25
 
