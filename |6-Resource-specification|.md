@@ -98,6 +98,7 @@ m=2.325g
 TM=mass of acrylic sheet + mass of foam sheet + mass of the plywood + one DC motor
 
 TM=621+1080+2.325+170
+
 TM=1873.3g
 TM=1.8733kg
   
