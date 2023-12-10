@@ -1,59 +1,35 @@
 ## Given
-. Diameter of the hole = 5mm
+. Diameter of the hole = 5mm=0.5cm
 
-. Radius of the hole = 2.5mm
+. Radius of the hole = 2.5mm=0.25cm
 
 . density of the acrylic sheet = 1.15gcm^-3
 
 . density of the foam sheet = 0.015gcm^-3
 
-. Mass of the dc motor = 170gm 
+. Mass of the dc motor = 170g 
 
 . density of the plywood = 0.4gcm^-3  
        
-. Length of the acrylic sheet = 457.2mm
+. Length of the acrylic sheet = 457.2mm=45.72
 
-. Breadth of the acrylic sheet = 304.8mm
+. Breadth of the acrylic sheet = 304.8mm=30.48cm
 
-. thickness of the acrylic sheet = 4mm
+. thickness of the acrylic sheet = 4mm=0.4cm
 
-. Thickness of the window 10mm
+. Thickness of the window 20mm=2cm
 
-. length of the window = 457.2mm
+. length of the window = 457.2mm=45.72cm
 
-. Breadth if the window = 304.8mm
+. Breadth if the window = 304.8mm=30.48cm
 
 . Speed of the DC motor = 60rpm
 
-. Length pf the foam sheet = 318.4mm
+. Length pf the foam sheet = 318.4mm=31.84cm
 
-. Breadth of the foam sheet = 318.4mm
+. Breadth of the foam sheet = 318.4mm=31.48cm
 
-. Thickness of the foam sheet = 5mm
-
-## Calculation of acrylic sheet
-
-l=45cm
-
-w=30cm
-
-h=0.5cm
-
-Volume
-
-v=l * w * h
-
-v=45 * 30 * 0.5
-
-v=675cm^3
-
-Mass
-
-m=Density*volume
-
-m=1.15 * 675
-
-m=0.7g
+. Thickness of the foam sheet = 2.5mm=0.25cm
 
 ## Calculation of acrylic sheet
 
@@ -61,30 +37,54 @@ l=45cm
 
 w=30cm
 
-h=10cm
+h=0.4cm
 
 Volume
 
 v=l * w * h
 
-v=45 * 30 * 10
+v=45 * 30 * 0.4
 
-v=13500cm^3
+v=540cm^3
 
 Mass
 
 m=Density*volume
 
-m=0.4*13500 
+m=1.15 * 540
 
-m=5400g
+m=621g
+
+## Calculation of plywood
+
+l=45cm
+
+w=30cm
+
+h=2cm
+
+Volume
+
+v=l * w * h
+
+v=45 * 30 * 2
+
+v=2700cm^3
+
+Mass
+
+m=Density*volume
+
+m=0.4*2700 
+
+m=1080g
 
 ## Calculation of foam sheet
 V=l*B*H
 
-V=31.8*20*0.5
+V=31*20*0.25
 
-V=318cm^3
+V=155cm^3
 
 Mass
 
@@ -92,22 +92,44 @@ m=Density * Volume
 
 m=0.015 * 318cm^3
 
-m=4.77g
+m=2.325g
 
 ## Total mass
 TM=mass of acrylic sheet + mass of foam sheet + mass of the plywood + one DC motor
-TM=0.7+4.77+5400+170
-TM=5575g
-TM=5kg
+
+TM=621+1080+2.325+170
+TM=1873.3g
+TM=1.8733kg
   
 ## Force Calculation
 F=μk*m*g
-F=0.2*5*9.8
-F=9.8kgms⁻¹
+F=0.4*1.8733*9.8
+F=7.3433kgms⁻¹
+F=7.3433*9.806
+F=72N
 
 Torque
 T=F*r
- =9.8*2.5
-T=24.5Nm
+T=1.8Nm
+Considering Safety factor = 1.8 * 1.5=2.7kg/cm
+
+Corresponding each motor rpm = 60rpm
+
+## Adaptor calculation
+|Components|quantity|Voltage|Current|Total Current|
+|----------|--------|--------|------|---------|
+|Arduino mega|1|12 V|320mA|0.38A|
+|60rpm-DC motor|1|12 V|300mA|0.36A|
+
+## Power
+Total Current=0.74A
+
+Power=V*I
+
+Power=12*0.74
+
+|Power=8W|
+|---|
+
 
 
