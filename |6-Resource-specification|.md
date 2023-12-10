@@ -112,6 +112,7 @@ F=72N
 Torque
 T=F*r
 T=1.8Nm
+
 Considering Safety factor = 1.8 * 1.5=2.7kg/cm
 
 Corresponding each motor rpm = 60rpm
