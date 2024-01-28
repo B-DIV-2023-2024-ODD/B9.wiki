@@ -23,7 +23,7 @@
 
 . Breadth if the window = 304.8mm=30.48cm
 
-. Speed of the DC motor = 60rpm
+. Speed of the Servo motor = 180rpm
 
 . Length pf the foam sheet = 318.4mm=31.84cm
 
@@ -121,7 +121,7 @@ Corresponding each motor rpm = 60rpm
 |Components|quantity|Voltage|Current|Total Current|
 |----------|--------|--------|------|---------|
 |Arduino mega|1|12 V|320mA|0.38A|
-|60rpm-DC motor|1|12 V|300mA|0.36A|
+|Servo motor 180rpm|2|12 V|400mA|0.40A|
 
 ## Power
 Total Current=0.74A
