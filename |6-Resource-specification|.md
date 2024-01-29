@@ -11,7 +11,7 @@
 
 . density of the plywood = 0.4gcm^-3  
        
-. Length of the acrylic sheet = 457.2mm=45.72
+. Length of the acrylic sheet = 457.2mm=45.72cm
 
 . Breadth of the acrylic sheet = 304.8mm=30.48cm
 
