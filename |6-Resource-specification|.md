@@ -103,14 +103,21 @@ TM=1873.3g
 TM=1.8733kg
   
 ## Force Calculation
+
 F=μk*m*g
+
 F=0.4*1.8733*9.8
+
 F=7.3433kgms⁻¹
+
 F=7.3433*9.806
+
 F=72N
 
 Torque
+
 T=F*r
+
 T=1.8Nm
 
 Considering Safety factor = 1.8 * 1.5=2.7kg/cm
