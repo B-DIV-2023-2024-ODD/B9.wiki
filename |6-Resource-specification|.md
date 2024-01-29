@@ -7,7 +7,7 @@
 
 . density of the foam sheet = 0.015gcm^-3
 
-. Mass of the dc motor = 170g 
+. Mass of the two Servo motor = 72g 
 
 . density of the plywood = 0.4gcm^-3  
        
