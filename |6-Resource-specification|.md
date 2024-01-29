@@ -105,25 +105,28 @@ TM=1.7753kg
   
 ## Force Calculation
 
-F=μk*m*g
+F=μk * m * g
 
-F=0.4*1.8733*9.8
+F=0.4 * 1.7753 * 9.8
 
-F=7.3433kgms⁻¹
+F=6.9591kgms⁻¹
 
-F=7.3433*9.806
+F=6.9591 * 9.806
 
-F=72N
+F=68N
 
 Torque
 
 T=F*r
 
-T=1.8Nm
+T=68 * 0.25
 
-Considering Safety factor = 1.8 * 1.5=2.7kg/cm
+T=1.7Nm
 
-Corresponding each motor rpm = 60rpm
+Considering Safety factor = 1.7 * 1.5
+                          =2.5kg/cm
+
+Corresponding each motor rpm = 180rpm
 
 ## Adaptor calculation
 |Components|quantity|Voltage|Current|Total Current|
@@ -132,13 +135,13 @@ Corresponding each motor rpm = 60rpm
 |Servo motor 180rpm|2|12 V|400mA|0.40A|
 
 ## Power
-Total Current=0.74A
+Total Current=0.78A
 
-Power=V*I
+Power=V * I
 
-Power=12*0.74
+Power=12*0.78
 
-|Power=8W|
+|Power=9W|
 |---|
 
 
